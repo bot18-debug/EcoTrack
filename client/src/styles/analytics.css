@@ -1,0 +1,33 @@
+.analytics-container {
+  padding: 20px;
+}
+
+.analytics-container h1 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.recommendation-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+  border-left: 4px solid #2ecc71;
+}
+
+.recommendation-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.recommendation-card p {
+  color: #555;
+  line-height: 1.6;
+}
